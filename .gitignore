@@ -361,3 +361,10 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/appsettings.json
+/dating.db*
+/dating.db
+/appsettings.Development.json
+/appsettings.Development.json
+/dating.db
+/dating.db
